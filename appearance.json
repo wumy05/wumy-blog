@@ -5,6 +5,6 @@
   "blur": 0,
   "shade": 0,
   "motion": "snow",
-  "speed": 15,
-  "strength": 70
+  "speed": 10,
+  "strength": 100
 }
