@@ -1,7 +1,21 @@
 [
   {
+    "id": "fb428b2a-b78c-493a-aa64-22df36381604",
+    "title": "测试Dot写的网站！",
+    "summary": "这是一篇用于检查排版与存储的演示文章，可在博主编辑器中更新。",
+    "category": "技术探索",
+    "tags": [
+      "Dot",
+      "chatgpt"
+    ],
+    "body": "![图片说明](https://example.com/image.png)",
+    "publishedAt": "2026-12-22T12:30:03.678Z",
+    "updatedAt": "2026-12-22T12:30:03.678Z"
+  },
+  {
     "id": "format-demo",
     "title": "博客格式演示：Markdown 与 LaTeX",
+    "body": "# 一级标题\n\n这是一篇**格式演示**文章，不代表正式个人内容。\n\n## Markdown 排版\n\n普通文字、**加粗内容**、*斜体文字*、++下划线文字++、~~删除线~~，以及 [GitHub Pages](https://pages.github.com/) 链接。\n\n### 列表与引用\n\n- 学习笔记\n- 技术探索\n- 生活随想\n\n> 这是一段引用文字。\n\n| 功能 | 状态 |\n| --- | --- |\n| Markdown | 演示 |\n| LaTeX | 演示 |\n\n## 数学公式\n\n行内公式：$E=mc^2$，以及 $a_i^2+b_i^2=c_i^2$。\n\n$$\n\\frac{1}{n}\\sum_{i=1}^{n}x_i\n$$\n\n另一个公式：\\( f(x)=x^2 \\)。\n\n## 代码块\n\n```python\nprint(\"Hello, Fieldnotes!\")\n```\n",
     "summary": "这是一篇用于检查排版与存储的演示文章，可在博主编辑器中更新。",
     "category": "技术探索",
     "tags": [
@@ -10,7 +24,6 @@
       "博客"
     ],
     "publishedAt": "2026-12-22T12:13:20.222Z",
-    "updatedAt": "2026-12-22T12:13:20.222Z",
-    "body": "# 一级标题\n\n这是一篇**格式演示**文章，不代表正式个人内容。\n\n## Markdown 排版\n\n普通文字、**加粗内容**、*斜体文字*、++下划线文字++、~~删除线~~，以及 [GitHub Pages](https://pages.github.com/) 链接。\n\n### 列表与引用\n\n- 学习笔记\n- 技术探索\n- 生活随想\n\n> 这是一段引用文字。\n\n| 功能 | 状态 |\n| --- | --- |\n| Markdown | 演示 |\n| LaTeX | 演示 |\n\n## 数学公式\n\n行内公式：$E=mc^2$，以及 $a_i^2+b_i^2=c_i^2$。\n\n$$\n\\frac{1}{n}\\sum_{i=1}^{n}x_i\n$$\n\n另一个公式：\\( f(x)=x^2 \\)。\n\n## 代码块\n\n```python\nprint(\"Hello, Fieldnotes!\")\n```\n"
+    "updatedAt": "2026-12-22T12:13:20.222Z"
   }
 ]
