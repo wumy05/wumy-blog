@@ -1,0 +1,10 @@
+{
+  "preset": "mist",
+  "image": "",
+  "opacity": 88,
+  "blur": 12,
+  "shade": 18,
+  "motion": "aurora",
+  "speed": 28,
+  "strength": 55
+}
