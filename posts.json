@@ -8,9 +8,9 @@
       "Dot",
       "chatgpt"
     ],
-    "body": "![图片说明](https://example.com/image.png)",
+    "body": "这是 ***chatgpt*** 的 ***Dot*** 给我写的博客网站，我来 ++test++ 一下,所以这可能会用到这里的~~所有编辑功能~~，Therefore,\n# 请不要见怪！~~It does no matter~~\nlet me try to show a picture:\n\n![1000](assets/1f8a70af-bfe6-49f3-9b9e-27a1d1b7b286.webp)\n\n- 我又想试试这个list\n- 请输入文本\n1. Blah-blah-blah\n[神奇入口](https://sygu.cc/)\n\n> 着重强调！\n\n---\n测试代码块\n`printf(\"Hello 万能のspy\")`\n\n测试表格\n| x | y | z |\n| --- | --- | --- |\n| ? | ? | ? |\n| ? | ? | ? |\n\n测试latex\n$\\frac{1}{2}$, $\\Sigma{2}{x}$\n\n\n\n\n发现严重bug:Ctrl+Z 对某些操作撤销无效！网页图片链接按钮不能用，代码块只能写一行！\n还有些不痛不痒的毛病：e.g西文与中文之间无间距得手敲空格。",
     "publishedAt": "2026-12-22T12:30:03.678Z",
-    "updatedAt": "2026-12-22T12:30:03.678Z"
+    "updatedAt": "2026-12-22T12:53:07.728Z"
   },
   {
     "id": "format-demo",
