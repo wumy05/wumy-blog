@@ -1,14 +1,26 @@
 [
   {
+    "id": "700e36e5-ac8c-45f6-88d1-8f5c0f2abf21",
+    "title": "测试剩下的bug",
+    "summary": "我们现在测试上一篇留下的bug是否修复",
+    "category": "技术探索",
+    "tags": [
+      "bug"
+    ],
+    "body": "网页图片链接能正常加载否？\n\n![图片](https://files.itab.link/itab/defaultWallpaper/videos/v-2.jpg?x-oss-process=image/resize,m_fill,limit_1,w_400,h_200/quality,q_93/format,avif&a=1.svg)\n\n![图片](https://files.itab.link/wallpaper/wallspic/20241101645m10.jpeg?x-oss-process=image/resize,m_fill,limit_1,w_230,h_129/quality,Q_93/format,avif)\n\n![图片](https://files.itab.link/wallpaper/wallspic/168102.jpg?x-oss-process=image/resize,m_fill,limit_1,w_230,h_129/quality,Q_93/format,avif)\n\nCtrl+Z和Ctrl+Y也可以正常使用\n\n最后是代码块, 简单的写点东西结束：\n\n\n```cpp\n#include<iostream>\nconst int mod = 1e5+7;\nusing namespace std;\n\nint quick_pow(int a, int b){\n    if(b == 0)    return 1;\n    else if(b == 1)    return a % mod;\n    if(b & 1) return (a % mod * quick_pow(a, b - 1)) % mod;\n    int temp = quick_pow(a, b >> 1, mod);\n    return temp * temp % mod;\n}\n\nint main(){\n    cin>>a>>b;\n    cout<<quick_pow(a, b);\n    return 0;\n}\n```\n\n有代码块了可以把~~单行的~~删掉了, 还有的小问题，代码缩进tab用不了，ok再改改结束/\n",
+    "publishedAt": "2026-12-22T13:17:48.663Z",
+    "updatedAt": "2026-12-22T13:17:48.663Z"
+  },
+  {
     "id": "fb428b2a-b78c-493a-aa64-22df36381604",
     "title": "测试Dot写的网站！",
+    "body": "这是 ***chatgpt*** 的 ***Dot*** 给我写的博客网站，我来 ++test++ 一下,所以这可能会用到这里的~~所有编辑功能~~，Therefore,\n# 请不要见怪！~~It does no matter~~\nlet me try to show a picture:\n\n![1000](assets/1f8a70af-bfe6-49f3-9b9e-27a1d1b7b286.webp)\n\n- 我又想试试这个list\n- 请输入文本\n1. Blah-blah-blah\n[神奇入口](https://sygu.cc/)\n\n> 着重强调！\n\n---\n测试代码块\n`printf(\"Hello 万能のspy\")`\n\n测试表格\n| x | y | z |\n| --- | --- | --- |\n| ? | ? | ? |\n| ? | ? | ? |\n\n测试latex\n$\\frac{1}{2}$, $\\Sigma{2}{x}$\n\n\n\n\n发现严重bug:Ctrl+Z 对某些操作撤销无效！网页图片链接按钮不能用，代码块只能写一行！\n还有些不痛不痒的毛病：e.g西文与中文之间无间距得手敲空格。",
     "summary": "这是一篇用于检查排版与存储的演示文章，可在博主编辑器中更新。",
     "category": "技术探索",
     "tags": [
       "Dot",
       "chatgpt"
     ],
-    "body": "这是 ***chatgpt*** 的 ***Dot*** 给我写的博客网站，我来 ++test++ 一下,所以这可能会用到这里的~~所有编辑功能~~，Therefore,\n# 请不要见怪！~~It does no matter~~\nlet me try to show a picture:\n\n![1000](assets/1f8a70af-bfe6-49f3-9b9e-27a1d1b7b286.webp)\n\n- 我又想试试这个list\n- 请输入文本\n1. Blah-blah-blah\n[神奇入口](https://sygu.cc/)\n\n> 着重强调！\n\n---\n测试代码块\n`printf(\"Hello 万能のspy\")`\n\n测试表格\n| x | y | z |\n| --- | --- | --- |\n| ? | ? | ? |\n| ? | ? | ? |\n\n测试latex\n$\\frac{1}{2}$, $\\Sigma{2}{x}$\n\n\n\n\n发现严重bug:Ctrl+Z 对某些操作撤销无效！网页图片链接按钮不能用，代码块只能写一行！\n还有些不痛不痒的毛病：e.g西文与中文之间无间距得手敲空格。",
     "publishedAt": "2026-12-22T12:30:03.678Z",
     "updatedAt": "2026-12-22T12:53:07.728Z"
   },
