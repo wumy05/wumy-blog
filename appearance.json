@@ -1,10 +1,10 @@
 {
-  "preset": "night",
-  "image": "https://files.itab.link/wallhaven/full/8o/wallhaven-8ordoj.jpg?x-oss-process=image/resize,m_fill,limit_1,w_230,h_129/quality,Q_93/format,avif",
+  "preset": "plain",
+  "image": "https://files.itab.link/wallhaven/full/5w/wallhaven-5wy9v1.jpg?x-oss-process=image/resize,m_fill,limit_1,w_230,h_129/quality,Q_93/format,avif",
   "opacity": 0,
   "blur": 0,
-  "shade": 0,
-  "motion": "snow",
-  "speed": 10,
-  "strength": 100
+  "shade": 18,
+  "motion": "aurora",
+  "speed": 28,
+  "strength": 55
 }
