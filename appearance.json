@@ -1,10 +1,10 @@
 {
   "preset": "night",
-  "image": "https://files.itab.link/wallhaven/full/j3/wallhaven-j3lqlw.jpg",
+  "image": "https://files.itab.link/itab/defaultWallpaper/videos/16.jpg",
   "mobileMode": "cover",
   "mobileImage": "",
-  "mobileX": 75,
-  "mobileY": 27,
+  "mobileX": 26,
+  "mobileY": 23,
   "mobileZoom": 100,
   "opacity": 0,
   "blur": 0,
