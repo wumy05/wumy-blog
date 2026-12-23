@@ -1,10 +1,10 @@
 {
   "preset": "plain",
   "image": "https://files.itab.link/wallhaven/full/5w/wallhaven-5wy9v1.jpg",
-  "opacity": 20,
-  "blur": 2,
-  "shade": 16,
-  "motion": "snow",
-  "speed": 20,
+  "opacity": 0,
+  "blur": 0,
+  "shade": 5,
+  "motion": "aurora",
+  "speed": 10,
   "strength": 100
 }
