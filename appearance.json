@@ -1,10 +1,15 @@
 {
   "preset": "night",
-  "image": "https://files.itab.link/wallhaven/full/5w/wallhaven-5wy9v1.jpg",
+  "image": "https://files.itab.link/wallhaven/full/j3/wallhaven-j3lqlw.jpg",
+  "mobileMode": "cover",
+  "mobileImage": "",
+  "mobileX": 61,
+  "mobileY": 31,
+  "mobileZoom": 100,
   "opacity": 0,
   "blur": 0,
   "shade": 5,
-  "motion": "aurora",
+  "motion": "float",
   "speed": 10,
   "strength": 100
 }
