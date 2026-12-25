@@ -75,8 +75,14 @@ html[data-theme=light] .hero-art rect[fill="#e4eeff"]{fill:#fbfdff;stroke:#b4c8e
 html[data-theme=light] .hero-art circle[stroke="#91b7ef"]{stroke:#6e96cf}
 html[data-theme=light] .hero-art path[stroke="#82a9ef"]{stroke:#7599ca}
 html[data-theme=light] .hero-art path[fill="white"]{fill:#527ab9}
+
+/* Header-only identity and a resilient decorative avatar. */
+.header .brand{flex-shrink:0}
+.header .brand .logo{position:relative;overflow:hidden;flex:0 0 38px;font-size:16px;border-radius:9px;box-shadow:0 0 0 1px color-mix(in srgb,var(--line) 80%,transparent)}
+.header .brand .logo::after{content:"";position:absolute;inset:0;background-image:url("https://files.itab.link/wallhaven/full/n6/wallhaven-n62d8q.jpg");background-size:cover;background-repeat:no-repeat;background-position:50% 50%;pointer-events:none}
+@media(max-width:640px){.header .brand{gap:8px}.header .brand strong{font-size:clamp(15px,4.4vw,18px)}.header .brand .logo{width:36px;height:36px;flex-basis:36px}}
 </style></head><body>
-<header><div class="wrap header"><a class="brand" href="#home"><span class="logo">F</span><span><strong>拾光笔记</strong><small>FIELDNOTES</small></span></a><nav aria-label="主导航"><a href="#home" data-nav="home">首页</a><a href="#articles" data-nav="articles">文章</a><a href="#archive" data-nav="archive">归档</a><a href="#about" data-nav="about">关于</a></nav><div class="tools"><button class="btn" id="theme" aria-label="切换主题">☾</button><a class="btn primary" href="#write">写文章</a></div></div></header>
+<header><div class="wrap header"><a class="brand" href="#home"><span class="logo" aria-hidden="true">BC</span><span><strong>Bill Cipher&apos;s Blog</strong><small>FIELDNOTES</small></span></a><nav aria-label="主导航"><a href="#home" data-nav="home">首页</a><a href="#articles" data-nav="articles">文章</a><a href="#archive" data-nav="archive">归档</a><a href="#about" data-nav="about">关于</a></nav><div class="tools"><button class="btn" id="theme" aria-label="切换主题">☾</button><a class="btn primary" href="#write">写文章</a></div></div></header>
 <main id="app" class="wrap" aria-live="polite"><p class="muted">正在加载博客…</p></main><footer class="footer"><div class="wrap"><span>© 2026 拾光笔记 · Fieldnotes</span><span class="footerlinks"><a href="https://github.com/wumy05/wumy-blog" target="_blank" rel="noopener noreferrer">GitHub Pages</a></span></div></footer>
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
