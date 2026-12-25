@@ -3,13 +3,13 @@
   "image": "https://files.itab.link/wallhaven/full/6k/wallhaven-6kyjq7.jpg",
   "mobileMode": "cover",
   "mobileImage": "",
-  "mobileX": 79,
-  "mobileY": 20,
+  "mobileX": 77,
+  "mobileY": 0,
   "mobileZoom": 100,
   "opacity": 63,
   "blur": 0,
   "shade": 5,
-  "motion": "float",
+  "motion": "aurora",
   "speed": 10,
-  "strength": 100
+  "strength": 28
 }
