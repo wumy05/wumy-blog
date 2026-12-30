@@ -1,5 +1,21 @@
 [
   {
+    "id": "f2aa3b35-b91e-4e1c-9078-25089637743c",
+    "title": "Algorithm Design and Analysis",
+    "summary": "期中已过平均分，所以本文只记录期末要考的内容，我会简略其内容，这课程也太硬核了！！！🤯",
+    "category": "学习笔记",
+    "tags": [
+      "算法",
+      "Algorithm",
+      "期末周",
+      "final exam"
+    ],
+    "body": "\n---\n\n**FPT (fixed parameter tractable)**\nFPT (fixed parameter tractable) with respect to some parameter $k$ is the class of problems solvable in time $f(k) ⋅ \\text{poly}(n)$\n\nIf there's an algorithm whose running time is [[color:red]]$O(k! ⋅ n)$[[/color]]\nwhat's the $k$ would make the running time become polynomial time [[color:red]]$\\text{poly}(n)$[[/color]]？\n> **Solution:**\nWhat if [[color:red]]$O(k! ⋅ n)$[[/color]] is polynomial time, we regrad $k!=n^{O(1)}$\nand $k!=k^k$\nTherefore, [[color:red]]$k^k=n^{O(1)}$[[/color]]\nWe take the logarithm of both sides and obtain [[color:red]]$k\\text{log}k=O(\\text{log}n)$[[/color]] and repeat the process again [[color:red]]$\\text{log}k+\\text{log}(\\text{log}k)=O(\\text{log}(\\text{log}n))$[[/color]]\nWe know that $\\text{log}(\\text{log}k)\\ll \\text{log}k$ if $k$ is enough large.\nTherefore, [[color:red]]$\\text{log}k=O(\\text{log}(\\text{log}n))$[[/color]] and we substitute it into [[color:red]]$k\\text{log}k=O(\\text{log}n)$[[/color]] to  obtain [[color:red]]$k=\\frac{O(\\text{log}n)}{\\text{log}k}=O(\\frac{\\text{log}n}{\\text{log}(\\text{log}n)})$[[/color]].\n\n\n---\n",
+    "publishedAt": "2026-12-30T08:38:27.689Z",
+    "updatedAt": "2026-12-30T08:38:27.689Z",
+    "pinned": false
+  },
+  {
     "id": "3a18bd6f-596d-4a2d-896c-936c22c44dc0",
     "title": "Cryptography(2026F)",
     "summary": "Slides",
